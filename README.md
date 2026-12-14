@@ -1,5 +1,11 @@
-Hi, I'm **Sanskar** — a B.Tech AI undergrad at NIT Rourkela building end-to-end Machine Learning and Deep Learning applications backed by reliable APIs.  
-Currently focused on backend engineering, deploying AI systems, and sharpening my DSA in C++.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=170&section=header&text=Hi+there%2C%20I'm%20Sanskar&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Header Banner" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=550&lines=B.Tech+Artificial+Intelligence+%40+NIT+Rourkela;Building+AI+%2c+ML+%26+Backend+Systems;Practicing+DSA+in+C%2B%2B" alt="Typing Subtitle" />
+  </a>
+</p>   
+Currently focused on backend engineering, building end-to-end Machine Learning and Deep Learning applications backed by reliable APIs,deploying AI systems, and sharpening my DSA in C++.
+
 ### 🛠️ Tech Stack
 
 **Languages**  
@@ -22,6 +28,11 @@ Currently focused on backend engineering, deploying AI systems, and sharpening m
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Sentiment Analyser** | BiLSTM vs BiGRU benchmark on 1.6M tweets with a live prediction web app | Python, TensorFlow, JS | https://github.com/kulkarnisanskar17/Sentiment-Analyzer-
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=120&section=footer" alt="Footer Banner" />
+</p>
 
 
 <!--
